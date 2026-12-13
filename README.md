@@ -31,7 +31,7 @@ I built this project to practice Python file system automation while focusing on
 
 2. Clone this repository:
 
-   git clone <repository-url>
+   git clone https://github.com/vidhipatel2327/python-file-organizer.git
 
 3. Open the project folder:
 
